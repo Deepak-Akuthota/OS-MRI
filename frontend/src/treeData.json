@@ -1,0 +1,3203 @@
+{
+  "name": "Notepad Startup",
+  "children": [
+    {
+      "name": "RegQueryKey \n Silo08edfab2-07",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Desktop",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "CaretWidth",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "CursorBlinkRate",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Desktop",
+            "Multiplier": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n Desktop",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n Video",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0000",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n PruningMode",
+      "attributes": {
+        "Status": "NAME NOT FOUND",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n VIDEO",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "DISPLAY1",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n Avalon.Graphics",
+      "attributes": {
+        "Status": "NAME NOT FOUND",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 0000",
+      "attributes": {
+        "Status": "REPARSE",
+        "Multiplier": 2
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "PruningMode",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n DISPLAY1",
+      "attributes": {
+        "Status": "NAME NOT FOUND",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Desktop",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "CaretWidth",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n CursorBlinkRate",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 2
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Desktop",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Desktop",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryKey \n Silo08edfab2-07",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0000",
+            "Multiplier": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 0001",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "PruningMode",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n HardwareID",
+      "attributes": {
+        "Status": "BUFFER OVERFLOW",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n Video",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "DISPLAY1",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n Avalon.Graphics",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n Video",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0000",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n PruningMode",
+      "attributes": {
+        "Status": "NAME NOT FOUND",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n VIDEO",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "DISPLAY1",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Avalon.Graphics",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n Desktop",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "CaretWidth",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "CursorBlinkRate",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Desktop",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Desktop",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0009",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "(Default)",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0009",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryKey \n HKLM",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3D",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3D",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "globalN",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n global",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3D",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n Video0",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0000",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "PruningMode",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n 0001",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n HardwareID",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n Video",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video1",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 3
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "PruningMode",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n 0001",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n HardwareID",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video1",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n Video",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video2",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0002",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n PruningMode",
+      "attributes": {
+        "Status": "NAME NOT FOUND",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video2",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n VIDEO",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0009",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "(Default)",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0009",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3D",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3D",
+            "Multiplier": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n globalN",
+      "attributes": {
+        "Status": "NAME NOT FOUND",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "global",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3D",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n Video",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0000",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n PruningMode",
+      "attributes": {
+        "Status": "NAME NOT FOUND",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n VIDEO",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video1",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 3
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n PruningMode",
+      "attributes": {
+        "Status": "NAME NOT FOUND",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video1",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n VIDEO",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video2",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0002",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n VIDEO",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "PruningMode",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n Video2",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0009",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "(Default)",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n 0009",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3D",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 3D",
+      "attributes": {
+        "Status": "REPARSE GLOBAL",
+        "Multiplier": 2
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "globalN",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "global",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3D",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n ",
+      "attributes": {
+        "Status": "NAME NOT FOUND",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video0",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0000",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n VIDEO",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "PruningMode",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n Video0",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video1",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 3
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n VIDEO",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "PruningMode",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n 3&11583659&0&10",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n Video1",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Video",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video2",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "0002",
+            "Multiplier": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n 0001",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "PruningMode",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "0001",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n HardwareID",
+      "attributes": {
+        "Status": "BUFFER OVERFLOW",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "HardwareID",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "3&11583659&0&10",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegOpenKey \n Video",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Video2",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "VIDEO",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "QueryNameInformationFile",
+          "attributes": {
+            "Target": "Notepad.exe",
+            "Multiplier": 4
+          }
+        },
+        {
+          "name": "CreateFile",
+          "attributes": {
+            "Target": "Notepad.exe",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "QueryIdInformation \n Notepad.exe",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "CreateFile",
+          "attributes": {
+            "Target": "Notepad.exe",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "QueryIdInformation",
+          "attributes": {
+            "Target": "Notepad.exe",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "Notepad.exe",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "CreateFile",
+          "attributes": {
+            "Target": "18b4bf89-b6fe-4",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "QueryEAFile \n 18b4bf89-b6fe-4",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "CreateFile",
+          "attributes": {
+            "Target": "18b4bf89-b6fe-4",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "QueryEAFile",
+          "attributes": {
+            "Target": "18b4bf89-b6fe-4",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "WriteFile",
+          "attributes": {
+            "Target": "18b4bf89-b6fe-4",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "ReadFile",
+          "attributes": {
+            "Target": "18b4bf89-b6fe-4",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "WriteFile \n 18b4bf89-b6fe-4",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Extensions",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "DragDropExtensi",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Extensions",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryKey \n HKLM",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "Extensions",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "DragDropExtensi",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Extensions",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Spelling",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "CloseFile \n Spelling",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "OOBE",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "LaunchUserOOBE",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "OOBE",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryKey \n HKLM",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "OOBE",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "LaunchUserOOBE",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "OOBE",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "18b4bf89-b6fe-4",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "CloseFile \n 18b4bf89-b6fe-4",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "18b4bf89-b6fe-4",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "3dad325f-5789-4",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "3dad325f-5789-4",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "SegUIVar.ttf",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "CloseFile \n NotepadIcons.tt",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "3b075ddb5feaf3c",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "2296f0b191acd3d",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "App.xbf",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "GlobalStyles.xb",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "CloseFile \n ExpanderExStyle",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "OverwriteStyles",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "TabsBarResource",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "TabsBar.xbf",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "MainMenuBar.xbf",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "CloseFile \n StatusBar.xbf",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "StatusBarItem.x",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "StatusBarFormat",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "ScrollBar.xbf",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "CowriterInfoBut",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "CloseFile \n UserAvatar.xbf",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "FormattingToolb",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "SelectionIcon.x",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Colors",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "{11cb1665-b14c-",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCreateKey \n LocalState",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegSetValue",
+          "attributes": {
+            "Target": "WindowPositionL",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "LocalState",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "{11cb1665-b14c-",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCreateKey",
+          "attributes": {
+            "Target": "LocalState",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegSetValue \n WindowPositionT",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "LocalState",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "{11cb1665-b14c-",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCreateKey",
+          "attributes": {
+            "Target": "LocalState",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegSetValue",
+          "attributes": {
+            "Target": "WindowPositionR",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n LocalState",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "{11cb1665-b14c-",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCreateKey",
+          "attributes": {
+            "Target": "LocalState",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegSetValue",
+          "attributes": {
+            "Target": "WindowPositionB",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "LocalState",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryKey \n {11cb1665-b14c-",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCreateKey",
+          "attributes": {
+            "Target": "LocalState",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegSetValue",
+          "attributes": {
+            "Target": "WindowPositionW",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "LocalState",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "{11cb1665-b14c-",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCreateKey \n LocalState",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegSetValue",
+          "attributes": {
+            "Target": "WindowPositionH",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "LocalState",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "QueryNameInformationFile",
+          "attributes": {
+            "Target": "Notepad.exe",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "DirectXApps.sdb",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "CloseFile \n consola.ttf",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "calibri.ttf",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "segoeui.ttf",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "PackageFamilyNa",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Data",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n PackageFamily",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "UserAndPackage",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "PackageFullName",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "UserSid",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "UserAndPackage",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n Data",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Main",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Security",
+            "Multiplier": 2
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Internet Settin",
+            "Multiplier": 4
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "FeatureControl",
+            "Multiplier": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n Ole",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "DiagTrack",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n TreatAsClassInd",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "ClassIndex",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "PackagedCom",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Server",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "ActivatableClas",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n WindowsRuntime",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Package",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "ActivatableClas",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCreateKey",
+          "attributes": {
+            "Target": "AggregateResult",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegQueryValue \n data",
+      "attributes": {
+        "Status": "BUFFER OVERFLOW",
+        "Multiplier": 3
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "AggregateResult",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCreateKey",
+          "attributes": {
+            "Target": "AggregateResult",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegSetValue",
+          "attributes": {
+            "Target": "data",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n AggregateResult",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegOpenKey",
+          "attributes": {
+            "Target": "S-1-5-21-245603",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegQueryValue",
+          "attributes": {
+            "Target": "Microsoft.Windo",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegSetValue",
+          "attributes": {
+            "Target": "Microsoft.Windo",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "S-1-5-21-245603",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n Image File Exec",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "deepa",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "amd64_microsoft",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "CloseFile",
+          "attributes": {
+            "Target": "amd64_microsoft",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n Versions",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "HKLM",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "{BD473DC1-CFBB-",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "{D645CAD9-BE52-",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n Silo08edfab2-07",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 2
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "User Profile",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Geo",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Silo08edfab2-07",
+            "Multiplier": 1
+          }
+        },
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "Ids",
+            "Multiplier": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "RegCloseKey \n HKU",
+      "attributes": {
+        "Status": "SUCCESS",
+        "Multiplier": 1
+      },
+      "children": [
+        {
+          "name": "RegCloseKey",
+          "attributes": {
+            "Target": "{11cb1665-b14c-",
+            "Multiplier": 1
+          }
+        }
+      ]
+    }
+  ]
+}
